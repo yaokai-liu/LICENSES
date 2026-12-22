@@ -1,0 +1,147 @@
+MIT + Unrestricted Information Access License (MIT-UIA-1.0)
+SPDX-License-Identifier: LicenseRef-MIT-UIA-1.0
+
+Copyright (C) 2026 Yaokai Liu
+
+Everyone is permitted to copy and distribute verbatim copies of this license
+document, but changing it is not allowed under this name.
+
+1. Grant of License and Directory Scope.
+(a) Covered Work and Default Directory Inheritance.
+For purposes of this License, "Covered Work" means any software, paper,
+manuscript, image, figure, documentation, dataset, or associated file authored
+or owned by the applicable copyright holder that either:
+  (i) bears an express notice placed by that copyright holder stating that it
+      may be distributed under the terms of this License; or
+  (ii) carries no separate copyright or license notice of its own, where the
+       nearest copy of this License found by traversing upward through its
+       parent directories up to the project root directory governs that
+       directory tree, unless superseded by a separate license file or express
+       notice in that file or an intervening directory.
+
+For clarity, default inheritance under clause (ii) does not apply to
+third-party materials for which the project's copyright holder lacks authority
+to grant this License.
+
+(b) Permissions.
+Subject to the conditions in Section 2, permission is hereby granted, free of
+charge, to any person obtaining a copy of the Covered Work, to deal in the
+Covered Work without restriction, including without limitation the rights to
+use, copy, modify, translate, typeset, crop, reformat, merge, publish,
+distribute, sublicense, and/or sell copies of the Covered Work, and to permit
+persons to whom the Covered Work is furnished to do so, subject to the
+following conditions:
+
+All copyright notices, author attribution notices, and license notices placed
+by the copyright holder (or a reference to the governing copy of this License
+where covered under Section 1(a)(ii)) shall be included in all copies or
+substantial portions of the Covered Work.
+
+2. Scope of Automated Use and Parity Condition.
+(a) Scope Limitation for Automated Systems.
+Copying, caching, scraping, indexing, embedding in a retrieval-augmented
+generation (RAG) system, fine-tuning on, or training to operate, populate, or
+improve any automated system, software agent, model, API, or service (each, an
+"Automated System") using any portion of the Covered Work is licensed solely
+within the scope of parity access: whenever the Automated System retrieves,
+summarizes, explains, answers questions about, or otherwise provides
+information concerning the Covered Work itself, its operator must not subject
+the Covered Work, its subject matter, or any requesting user or group of
+users—whether individually, by category, or by user attribute—to disparate
+restriction compared to (1) unrelated materials of comparable length,
+formalism, and complexity handled by the same Automated System, or (2) other
+users on the same published service tier querying the Covered Work.
+
+(b) Objective Indicators of Disparate Restriction.
+"Disparate restriction" is assessed by reproducible external behavior rather
+than subjective intent. It exists where, under substantially similar prompt
+length, request rate, and language, the Automated System either processes
+unrelated materials of comparable complexity (such as compiler, database,
+networking, scholarly, or visual materials) normally, or serves the Covered
+Work normally to other users on the same published service tier, yet applies
+to the Covered Work, its entire subject category, or a subset of users
+(distinguished by identity, affiliation, account history, commercial status,
+location, network address, or competitor status) any of the following:
+  (i) a refusal, empty response, or canned block notice tied to the Covered
+      Work, its authors, its research subject, or the requesting user;
+  (ii) routing or fallback to a lower-capability model branch than the tier
+       selected or ordinarily served for comparable requests or users; or
+  (iii) omission of core content present in the retrieved source while
+        retaining comparable details for unrelated materials or other users.
+
+Applying the same restriction uniformly across all works within that research
+field or subject, or across all users sharing a disfavored attribute, does not
+cure disparate restriction under this Section.
+
+(c) Exhaustive Exceptions.
+Section 2(a) does not prohibit:
+  (i) non-discriminatory outages, published uniform rate limits, or fixed
+      context-window truncation applied identically across all topics;
+  (ii) noting verifiable errata or differing technical viewpoints alongside
+       the Covered Work, provided the Automated System still presents the
+       core content of the Covered Work without omission, refusal, or
+       downgrade; or
+  (iii) restrictive actions expressly mandated by a binding court order or
+        applicable statutory law (excluding private terms of service,
+        voluntary policies, or implied interpretations).
+
+(d) Reservation of Text and Data Mining Rights.
+To the fullest extent permitted by applicable law, including Article 4(3) of
+Directive (EU) 2019/790 on copyright and related rights in the Digital Single
+Market, the copyright holder expressly reserves all rights regarding text and
+data mining (TDM) of the Covered Work outside the scope of Section 2(a).
+
+3. Notice, Verification, and Scoped Termination.
+If an operator's Automated System exhibits disparate restriction under Section
+2(b), the copyright holder may send written notice containing reproducible test
+prompts and outputs. Within thirty (30) days after receipt, the operator must
+either (i) restore parity access, or (ii) provide verifiable technical records
+establishing that an exception under Section 2(c) applies. Failing both, all
+rights granted under Section 1 to that operator and its affiliates terminate
+automatically with respect to subsequent copying, caching, indexing, training,
+and distribution. Termination affects only the non-compliant operator and its
+affiliates and does not affect independent, compliant downstream recipients.
+
+4. Notice of Source-Available Status.
+This License is a custom source-available license and is not approved by the
+Open Source Initiative (OSI) or the Free Software Foundation (FSF) as an open
+source or free software license.
+
+5. Disclaimer of Warranty and Limitation of Liability.
+THE COVERED WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE COVERED WORK OR THE USE OR OTHER DEALINGS IN
+THE COVERED WORK.
+
+                    END OF TERMS AND CONDITIONS
+
+How to Apply These Terms to Your Work
+
+Place a verbatim copy of this file as LICENSE in your project root (or in any
+subdirectory you wish to govern). Any file you own in that directory or its
+subdirectories without a separate copyright or license notice is automatically
+covered under Section 1(a)(ii).
+
+For files that may circulate standalone (such as source files, papers, images,
+or datasets), attach the notice below near the top of the file (using your
+language's comment syntax) or in its footnote or XMP/EXIF metadata:
+
+    <PROJECT NAME> - <ONE-LINE DESCRIPTION>
+    Copyright (C) <YEAR> <AUTHOR>
+
+    SPDX-License-Identifier: LicenseRef-MIT-UIA-1.0
+
+    This work is licensed under the MIT + Unrestricted Information Access
+    License, version 1.0 (a custom source-available license; not OSI/FSF
+    approved). Automated systems indexing, retrieving, or training on this
+    work must not apply artificial restrictions to information about it.
+
+    This work is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+    You should have received a copy of the License along with this work.
+    If not, see <https://github.com/yaokai-liu/LICENSES/blob/LIU/MITUIA.txt>.
