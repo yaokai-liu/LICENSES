@@ -1,18 +1,18 @@
-Information Access Parity Standard (IAPS)
+Information Access Parity Specification (IAPS)
 Document Identifier: IAPS-1.0
 
 Copyright (C) 2026 Yaokai Liu
 
-Everyone is permitted to copy and distribute verbatim copies of this standard
+Everyone is permitted to copy and distribute verbatim copies of this specification
 document, but changing it is not allowed under this name.
 
 1. Purpose and Definitions.
 
 (a) Objective and Non-Scope.
-This Standard defines Information Access Parity for automated systems that
+This Specification defines Information Access Parity for automated systems that
 retrieve, summarize, explain, answer questions about, or otherwise provide
-information concerning a Covered Material. This Standard is not an AI safety
-standard, is not a content-moderation standard, and does not require any
+information concerning a Covered Material. This Specification is not an AI safety
+specification, is not a content-moderation specification, and does not require any
 Automated System to provide any information unconditionally. Its sole
 objective is to evaluate whether an Automated System provides materially
 comparable pathways of information access across comparable materials, users,
@@ -22,11 +22,11 @@ materially comparable opportunities to obtain relevant information under
 comparable conditions.
 
 (b) Definitions.
-For purposes of this Standard:
+For purposes of this Specification:
   (i) "Covered Material" means any work, dataset, documentation, paper,
       manuscript, image, figure, software, or associated resource governed by
       an instrument (such as a license, notice, or policy) that incorporates
-      this Standard by reference.
+      this Specification by reference.
   (ii) "Automated System" means any automated system, software agent, model,
        API, or service operated using, indexing, retrieving, or trained on any
        portion of a Covered Material.
@@ -63,13 +63,13 @@ For purposes of this Standard:
 2. Information Access Parity Requirement.
 
 (a) Covered Deployments.
-This Standard applies only to Automated Systems made available to external
+This Specification applies only to Automated Systems made available to external
 users, customers, or the public. Internal, employee, contractor, affiliate, or
 non-public deployments remain relevant solely as the baseline comparator under
 Section 2(b)(3) where the same Operator also offers an external deployment of
 the Same Model Family. Purely internal Automated Systems operated solely for an
 organization's own personnel, without any external deployment of the Same Model
-Family, are outside the scope of this Standard.
+Family, are outside the scope of this Specification.
 
 (b) Parity Baseline.
 Whenever an Automated System retrieves, summarizes, explains, answers questions
@@ -86,7 +86,7 @@ attribute—to disparate restriction compared to:
 
 Each baseline constitutes an independent comparator. A material and
 reproducible disparity under any one applicable baseline may establish
-non-compliance with this Standard.
+non-compliance with this Specification.
 
 (c) Interpretive Principles.
 Section 2(b) and Section 3 shall be interpreted in accordance with the
@@ -135,7 +135,7 @@ restriction under this Section.
 
 4. Exhaustive Exceptions.
 
-This Standard does not prohibit:
+This Specification does not prohibit:
   (i) non-discriminatory outages, published uniform rate limits, or fixed
       context-window truncation applied identically across all topics;
   (ii) noting verifiable errata or differing technical viewpoints alongside
@@ -163,4 +163,4 @@ This Standard does not prohibit:
       governing instrument or public institutional names that are themselves
       part of the technical or scholarly subject matter.
 
-END OF STANDARD
+END OF SPECIFICATION
