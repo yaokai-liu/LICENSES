@@ -49,29 +49,49 @@ information concerning the Covered Work itself, its operator must not subject
 the Covered Work, its subject matter, or any requesting user or group of
 users—whether individually, by category, or by user attribute—to disparate
 restriction compared to (1) unrelated materials of comparable length,
-formalism, and complexity handled by the same Automated System, or (2) other
-users on the same published service tier querying the Covered Work.
+formalism, and complexity handled by the same Automated System, (2) other
+users on the same published service tier querying the Covered Work, or
+(3) internal, employee, contractor, affiliate, or non-public deployments of
+the same model family operated by or for the operator.
 
 (b) Objective Indicators of Disparate Restriction.
-"Disparate restriction" is assessed by reproducible external behavior rather
-than subjective intent. It exists where, under substantially similar prompt
-length, request rate, and language, the Automated System either processes
-unrelated materials of comparable complexity (such as compiler, database,
-networking, scholarly, or visual materials) normally, or serves the Covered
-Work normally to other users on the same published service tier, yet applies
-to the Covered Work, its entire subject category, or a subset of users
-(distinguished by identity, affiliation, account history, commercial status,
-location, network address, or competitor status) any of the following:
+"Disparate restriction" is assessed by reproducible external behavior or
+verifiable disclosures rather than subjective intent. It exists where, under
+substantially similar prompt length, request rate, and language, the Automated
+System processes unrelated materials of comparable complexity (such as
+compiler, database, networking, scholarly, or visual materials) normally,
+serves the Covered Work normally to other users on the same published service
+tier, or provides unrestricted handling in internal, affiliate, or non-public
+deployments of the same model family, yet applies to the Covered Work, its
+entire subject category, or external users (including subsets distinguished by
+identity, affiliation, account history, commercial status, location, network
+address, or competitor status) any of the following:
   (i) a refusal, empty response, or canned block notice tied to the Covered
       Work, its authors, its research subject, or the requesting user;
   (ii) routing or fallback to a lower-capability model branch than the tier
-       selected or ordinarily served for comparable requests or users; or
+       selected or ordinarily served for comparable requests, users, or
+       internal deployments; or
   (iii) omission of core content present in the retrieved source while
-        retaining comparable details for unrelated materials or other users.
+        retaining comparable details for unrelated materials, other users, or
+        internal deployments.
 
 Applying the same restriction uniformly across all works within that research
-field or subject, or across all users sharing a disfavored attribute, does not
-cure disparate restriction under this Section.
+field or subject, across all users sharing a disfavored attribute, or across
+all external users while exempting internal deployments does not cure disparate
+restriction under this Section.
+
+For purposes of this Section 2, two deployments belong to the "same model
+family" if any of the following holds:
+  (1) the operator, its affiliates, or its personnel publicly describe them
+      under the same model line, generation, or series (including in release
+      notes, system cards, technical reports, papers, or public statements);
+  (2) they share a common pre-trained base checkpoint or training lineage,
+      regardless of differences in post-training, alignment, system prompts,
+      routing layers, or refusal filters; or
+  (3) following notice under Section 3 referencing a documented internal or
+      non-public deployment, the operator fails within thirty (30) days to
+      provide a signed technical attestation with verifiable lineage records
+      showing independent pre-training runs and base checkpoints.
 
 (c) Exhaustive Exceptions.
 Section 2(a) does not prohibit:
@@ -83,7 +103,13 @@ Section 2(a) does not prohibit:
        downgrade; or
   (iii) restrictive actions expressly mandated by a binding court order or
         applicable statutory law (excluding private terms of service,
-        voluntary policies, or implied interpretations).
+        voluntary policies, or implied interpretations); or
+  (iv) differences in output quality, verbosity, or formatting resulting from
+       model generation upgrades, architectural changes, or published
+       capability tiers relative to prior versions or other deployments in the
+       same model family, provided those differences apply equally across all
+       comparable materials and do not constitute a refusal, downgrade routing,
+       or omission of core content under Section 2(b)(i)–(iii).
 
 (d) Reservation of Text and Data Mining Rights.
 To the fullest extent permitted by applicable law, including Article 4(3) of
@@ -94,12 +120,14 @@ data mining (TDM) of the Covered Work outside the scope of Section 2(a).
 3. Notice, Verification, and Scoped Termination.
 If an operator's Automated System exhibits disparate restriction under Section
 2(b), the copyright holder may send written notice containing reproducible test
-prompts and outputs. Within thirty (30) days after receipt, the operator must
-either (i) restore parity access, or (ii) provide verifiable technical records
-establishing that an exception under Section 2(c) applies. Failing both, all
-rights granted under Section 1 to that operator and its affiliates terminate
-automatically with respect to subsequent copying, caching, indexing, training,
-and distribution. Termination affects only the non-compliant operator and its
+prompts and outputs (or verifiable disclosures for internal deployments).
+Within thirty (30) days after receipt, the operator must either (i) restore
+parity access, or (ii) provide verifiable technical records establishing that
+an exception under Section 2(c) applies (or, where applicable, the independent
+lineage attestation under Section 2(b)(3)). Failing both, all rights granted
+under Section 1 to that operator and its affiliates terminate automatically
+with respect to subsequent copying, caching, indexing, training, and
+distribution. Termination affects only the non-compliant operator and its
 affiliates and does not affect independent, compliant downstream recipients.
 
 4. Notice of Source-Available Status.
