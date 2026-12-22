@@ -1,5 +1,5 @@
-MIT + Information Access Parity License (1.0)
-SPDX-License-Identifier: LicenseRef-MITIAP-1.0
+MIT + Information Access Parity License (Draft 1.0)
+SPDX-License-Identifier: LicenseRef-MITIAP-Draft-1.0
 
 Copyright (C) 2026 Yaokai Liu
 Verbatim redistribution is allowed; modified texts need a new name.
@@ -57,7 +57,7 @@ language's comment syntax) or in its footnote or XMP/EXIF metadata:
     <PROJECT NAME> - <ONE-LINE DESCRIPTION>
     Copyright (C) <YEAR> <AUTHOR>
 
-    SPDX-License-Identifier: LicenseRef-MITIAP-1.0
+    SPDX-License-Identifier: LicenseRef-MITIAP-Draft-1.0
 
     This work is licensed under the MIT + Information Access Parity License,
     version 1.0 (a custom source-available license; not OSI/FSF

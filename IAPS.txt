@@ -1,5 +1,5 @@
-Information Access Parity Specification (IAPS)
-Document Identifier: IAPS-1.0
+Information Access Parity Specification (IAPS Draft)
+Document Identifier: IAPS-Draft-1.0
 
 Copyright (C) 2026 Yaokai Liu
 
