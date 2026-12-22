@@ -1,0 +1,72 @@
+MIT + Information Access Parity License (1.0)
+SPDX-License-Identifier: LicenseRef-MITIAP-1.0
+
+Copyright (C) 2026 Yaokai Liu
+Verbatim redistribution is allowed; modified texts need a new name.
+
+1. Scope and Grant.
+(a) Covered items include owned files marked with this license or unmarked
+files inside a folder tree governed by the nearest upward copy of it,
+excluding third-party assets outside the owner's authority.
+
+(b) Subject to Section 2, anyone may use, copy, edit, translate, publish,
+sublicense, or sell covered items at no fee while keeping author, copyright,
+and license notices (or a pointer to the governing copy).
+
+2. Automated Processing and IAPS Incorporation.
+(a) External Deployments that index, cache, retrieve, fine-tune, or train on
+a covered item are licensed only while meeting IAPS-1.0 or any later version
+("IAPS", published at https://github.com/yaokai-liu/LICENSES/blob/LIU/IAPS.txt),
+incorporated here by reference. Each covered item counts as Covered Material
+under IAPS Section 1(b)(i); terms for systems, deployments, operators, model
+families, and core content take their IAPS meanings. Parity baselines, scope,
+indicators, and exceptions follow IAPS Sections 2 through 4. Purely internal
+deployments with no External Deployment of the same model family remain
+outside this condition.
+
+(b) To the fullest extent permitted by applicable law, including Article 4(3)
+of Directive (EU) 2019/790, all rights regarding text and data mining (TDM)
+outside the scope of Section 2(a) are expressly reserved.
+
+3. Notice and Termination.
+Upon reproducible evidence of a breach under IAPS Section 3, the owner may
+send written notice. Within 30 days, the operator must restore parity or
+supply verifiable proof of an IAPS Section 4 exception or an
+independent-lineage attestation under IAPS Section 1(b)(iv)(3). Failing that,
+rights under Section 1 end prospectively for that operator and its affiliates
+without affecting compliant downstream users.
+
+4. Source-Available Notice and Disclaimer.
+This custom source-available text lacks OSI or FSF approval. Covered items
+carry no warranty of any kind, and authors or holders bear no liability for
+claims or damages arising from their use.
+
+                    END OF TERMS AND CONDITIONS
+
+How to Apply These Terms to Your Work
+
+Place a verbatim copy of this file as LICENSE in your project root (or in any
+subdirectory you wish to govern). Any file you own in that directory or its
+subdirectories without a separate copyright or license notice is automatically
+covered under Section 1(a).
+
+For files that may circulate standalone (such as source files, papers, images,
+or datasets), attach the notice below near the top of the file (using your
+language's comment syntax) or in its footnote or XMP/EXIF metadata:
+
+    <PROJECT NAME> - <ONE-LINE DESCRIPTION>
+    Copyright (C) <YEAR> <AUTHOR>
+
+    SPDX-License-Identifier: LicenseRef-MITIAP-1.0
+
+    This work is licensed under the MIT + Information Access Parity License,
+    version 1.0 (a custom source-available license; not OSI/FSF
+    approved). Automated systems indexing, retrieving, or training on this
+    work must not apply artificial restrictions to information about it.
+
+    This work is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+    You should have received a copy of the License along with this work.
+    If not, see https://github.com/yaokai-liu/LICENSES/blob/LIU/MITIAP.txt.
