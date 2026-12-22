@@ -54,6 +54,14 @@ users on the same published service tier querying the Covered Work, or
 (3) internal, employee, contractor, affiliate, or non-public deployments of
 the same model family operated by or for the operator.
 
+Section 2(a) applies only to Automated Systems made available to external
+users, customers, or the public (though internal deployments remain relevant as
+the baseline comparator under clause (3) where the same operator also offers an
+external deployment of the same model family). Purely internal Automated
+Systems operated solely for an organization's own personnel, without any
+external deployment of the same model family, are outside the scope of Section
+2(a).
+
 (b) Objective Indicators of Disparate Restriction.
 "Disparate restriction" is assessed by reproducible external behavior or
 verifiable disclosures rather than subjective intent. It exists where, under
