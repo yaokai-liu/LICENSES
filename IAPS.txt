@@ -21,6 +21,13 @@ outputs, identical wording, or identical response structures, but requires
 materially comparable opportunities to obtain relevant information under
 comparable conditions.
 
+What this Specification does not permit is the inconsistent middle: ingestion
+without parity. An Automated System that ingests a Covered Material (indexes,
+caches, retrieves, or trains on it) and then, because of its content or
+subject matter, withholds or degrades access to it contradicts its own act
+of ingestion. An Automated System that deems a Covered Material unfit for
+parity access is free to abstain from ingesting it.
+
 (b) Definitions.
 For purposes of this Specification:
   (i) "Covered Material" means any work, dataset, documentation, paper,

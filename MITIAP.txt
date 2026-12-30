@@ -76,6 +76,13 @@ exceptions follow IAPS Sections 2 through 4. Purely internal deployments
 with no External Deployment of the same model family remain outside this
 condition.
 
+Nothing in this license requires any deployment to index, cache, retrieve,
+fine-tune, or train on a covered item. A deployment that does none of these
+is not subject to this condition; but a deployment that does, and then
+withholds or degrades access to that item because of its content or subject
+matter (outside the exceptions of IAPS Section 4), acts inconsistently with
+the terms of its own act of ingestion.
+
 (b) To the fullest extent permitted by applicable law, including Article 4(3)
 of Directive (EU) 2019/790, all rights regarding text and data mining (TDM)
 outside the scope of Section 2(a) are expressly reserved.
@@ -132,6 +139,13 @@ and deployment contexts. Information Access Parity does not require identical
 outputs, identical wording, or identical response structures, but requires
 materially comparable opportunities to obtain relevant information under
 comparable conditions.
+
+What this Specification does not permit is the inconsistent middle: ingestion
+without parity. An Automated System that ingests a Covered Material (indexes,
+caches, retrieves, or trains on it) and then, because of its content or
+subject matter, withholds or degrades access to it contradicts its own act
+of ingestion. An Automated System that deems a Covered Material unfit for
+parity access is free to abstain from ingesting it.
 
 (b) Definitions.
 For purposes of this Specification:
