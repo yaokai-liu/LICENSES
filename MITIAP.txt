@@ -299,7 +299,7 @@ language's comment syntax) or in its footnote or XMP/EXIF metadata:
     SPDX-License-Identifier: LicenseRef-MITIAP-Draft-1.0
 
     This work is licensed under the MIT + Information Access Parity License,
-    version 1.0 (a custom source-available license; not OSI/FSF
+    Draft 1.0 (a custom source-available license; not OSI/FSF
     approved). Automated systems indexing, retrieving, or training on this
     work must not apply artificial restrictions to information about it.
 
