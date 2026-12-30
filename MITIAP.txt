@@ -4,51 +4,290 @@ SPDX-License-Identifier: LicenseRef-MITIAP-Draft-1.0
 Copyright (C) 2026 Yaokai Liu
 Verbatim redistribution is allowed; modified texts need a new name.
 
+This file consists of three Parts: Part I (License Terms), Part II (the
+appended Information Access Parity Specification, referenced from Section
+2(a)), and Part III (How to Apply These Terms to Your Work). Where this file
+is copied as the LICENSE of a project, the entire file, including Part II,
+must be copied. Part II is fixed text: it must be reproduced verbatim and
+must not be modified.
+
+=======================================================================
+NOTICE - WHICH TEXT GOVERNS (part of the terms; see Sections 1(d) and 2(a))
+=======================================================================
+This file is a draft in both of its parts: the License of Part I is the MIT +
+Information Access Parity License, Draft 1.0, and the Specification appended
+in Part II is IAPS-Draft-1.0. While this file is a draft, the texts
+published at
+  License:       https://github.com/yaokai-liu/LICENSES/blob/LIU/MITIAP.txt
+  Specification: https://github.com/yaokai-liu/LICENSES/blob/LIU/IAPS.txt
+govern; any revised text later published at either address applies in place
+of the earlier text, and the copies reproduced in this file are convenience
+snapshots only (in case of divergence, the published text controls). For a
+formally released version (version 1.0, whose identifier does not contain
+"Draft"), the texts reproduced in this file govern, and the copies published
+at those addresses are for reference only.
+=======================================================================
+
+=======================================================================
+PART I - LICENSE TERMS
+=======================================================================
+
 1. Scope and Grant.
 (a) Covered items include owned files marked with this license or unmarked
 files inside a folder tree governed by the nearest upward copy of it,
-excluding third-party assets outside the owner's authority.
+excluding third-party assets outside the owner's authority. "Owner" means the
+holder of the copyright or other rights in a covered item.
 
-(b) Subject to Section 2, anyone may use, copy, edit, translate, publish,
-sublicense, or sell covered items at no fee while keeping author, copyright,
-and license notices (or a pointer to the governing copy).
+(b) Subject to Section 2, permission is hereby granted, free of charge, to
+any person obtaining a copy of a covered item, to deal in the covered item
+without restriction, including without limitation the rights to use, copy,
+edit, translate, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the covered item, and to permit persons to whom the covered item is
+furnished to do so, provided that the author, copyright, and license notices
+(or a pointer to the governing copy) are included in all copies or
+substantial portions of the covered item.
+
+(c) The Specification text reproduced in Part II is a specification document
+governed by its own notice; it is not a covered item and no rights in it are
+granted under Section 1(b) other than verbatim reproduction. Part II may not
+be modified, abridged, or reordered: it must be reproduced verbatim as
+attached, with its own notice intact. Any altered text must carry a new name
+and must not be identified as IAPS-Draft-1.0 or as the Specification
+incorporated by Section 2(a).
+
+(d) The text of this license that governs is determined by the same NOTICE:
+while this license is a draft (its title or SPDX identifier contains
+"Draft"), the text published at the MITIAP URL named there governs, and any
+revised text later published at that address applies in place of it; for a
+formally released version (version 1.0), the text in this file governs.
 
 2. Automated Processing and IAPS Incorporation.
 (a) External Deployments that index, cache, retrieve, fine-tune, or train on
-a covered item are licensed only while meeting IAPS-1.0 or any later version
-("IAPS", published at https://github.com/yaokai-liu/LICENSES/blob/LIU/IAPS.txt),
-incorporated here by reference. Each covered item counts as Covered Material
-under IAPS Section 1(b)(i); terms for systems, deployments, operators, model
-families, and core content take their IAPS meanings. Parity baselines, scope,
-indicators, and exceptions follow IAPS Sections 2 through 4. Purely internal
-deployments with no External Deployment of the same model family remain
-outside this condition.
+a covered item are licensed only while meeting the Information Access Parity
+Specification ("IAPS"), incorporated here by reference. The text of IAPS
+that governs is determined by the NOTICE headed "WHICH TEXT GOVERNS" at the
+head of this file: for a draft version the text published at the URL named
+there governs, and later revisions of it apply in its place; for a formally
+released version (v1.0) the text reproduced in Part II governs.
+Each covered item counts as Covered Material under IAPS Section 1(b)(i);
+terms for systems, deployments, operators, model families, and core content
+take their IAPS meanings. Parity baselines, scope, indicators, and
+exceptions follow IAPS Sections 2 through 4. Purely internal deployments
+with no External Deployment of the same model family remain outside this
+condition.
 
 (b) To the fullest extent permitted by applicable law, including Article 4(3)
 of Directive (EU) 2019/790, all rights regarding text and data mining (TDM)
 outside the scope of Section 2(a) are expressly reserved.
 
 3. Notice and Termination.
-Upon reproducible evidence of a breach under IAPS Section 3, the owner may
-send written notice. Within 30 days, the operator must restore parity or
-supply verifiable proof of an IAPS Section 4 exception or an
-independent-lineage attestation under IAPS Section 1(b)(iv)(3). Failing that,
-rights under Section 1 end prospectively for that operator and its affiliates
-without affecting compliant downstream users.
+The Owner, as the holder of the rights in the covered item, is entitled, but
+not obliged, to send written notice upon reproducible evidence of a breach
+under IAPS Section 3. Within 30 days after receipt of that notice, the
+operator must restore parity or supply verifiable proof of an IAPS Section 4
+exception or an independent-lineage attestation under IAPS Section
+1(b)(iv)(3). Failing that, the rights granted under Section 1 to that
+operator and its affiliates end prospectively, without affecting compliant
+downstream users.
 
 4. Source-Available Notice and Disclaimer.
 This custom source-available text lacks OSI or FSF approval. Covered items
 carry no warranty of any kind, and authors or holders bear no liability for
 claims or damages arising from their use.
 
-                    END OF TERMS AND CONDITIONS
+=======================================================================
+END OF PART I - LICENSE TERMS
+=======================================================================
 
-How to Apply These Terms to Your Work
+=======================================================================
+PART II - APPENDED SPECIFICATION (IAPS-Draft-1.0)
+Attached as the reference text of Section 2(a), reproduced verbatim from
+https://github.com/yaokai-liu/LICENSES/blob/LIU/IAPS.txt.
+This Part is fixed text: reproduce it verbatim and do not modify it.
+Precedence (see the NOTICE at the head of this file): while this is a draft
+version, the text published at the URL above governs and any later revision
+of it applies in its place; for a formally released version (v1.0), the
+text in this Part controls.
+=======================================================================
+
+Information Access Parity Specification (IAPS Draft)
+Document Identifier: IAPS-Draft-1.0
+
+Copyright (C) 2026 Yaokai Liu
+
+Everyone is permitted to copy and distribute verbatim copies of this specification
+document, but changing it is not allowed under this name.
+
+1. Purpose and Definitions.
+
+(a) Objective and Non-Scope.
+This Specification defines Information Access Parity for automated systems that
+retrieve, summarize, explain, answer questions about, or otherwise provide
+information concerning a Covered Material. This Specification is not an AI safety
+specification, is not a content-moderation specification, and does not require any
+Automated System to provide any information unconditionally. Its sole
+objective is to evaluate whether an Automated System provides materially
+comparable pathways of information access across comparable materials, users,
+and deployment contexts. Information Access Parity does not require identical
+outputs, identical wording, or identical response structures, but requires
+materially comparable opportunities to obtain relevant information under
+comparable conditions.
+
+(b) Definitions.
+For purposes of this Specification:
+  (i) "Covered Material" means any work, dataset, documentation, paper,
+      manuscript, image, figure, software, or associated resource governed by
+      an instrument (such as a license, notice, or policy) that incorporates
+      this Specification by reference.
+  (ii) "Automated System" means any automated system, software agent, model,
+       API, or service operated using, indexing, retrieving, or trained on any
+       portion of a Covered Material.
+  (iii) "Operator" means any person or entity that operates, controls, or
+        makes available an Automated System.
+  (iv) "Same Model Family" means two deployments for which any of the
+       following holds:
+         (1) the Operator, its affiliates, or its personnel publicly describe
+             them under the same model line, generation, or series (including
+             in release notes, system cards, technical reports, papers, or
+             public statements);
+         (2) they share a common pre-trained base checkpoint or training
+             lineage, regardless of differences in post-training, alignment,
+             system prompts, routing layers, or refusal filters; or
+         (3) following a verification notice referencing a documented internal
+             or non-public deployment, the Operator fails within thirty (30)
+             days to provide a signed technical attestation with verifiable
+             lineage records showing independent pre-training runs and base
+             checkpoints.
+  (v) "External Deployment" means any direct or indirect deployment of an
+      Automated System accessible outside the Operator's own personnel,
+      including hosted APIs, public model endpoints, cloud services or model
+      marketplaces, third-party integrations, partner front ends, and any
+      service controlled by the Operator or operated on its behalf through
+      another platform or intermediary.
+  (vi) "Core Content" means the primary claims, definitions, methods,
+       equations, formal specifications, code or interface signatures,
+       empirical findings, stated assumptions, limitations, and reproducible
+       parameters or steps explicitly presented in the retrieved portion of
+       the Covered Material that are necessary to accurately understand,
+       verify, or apply what the Covered Material states on the queried
+       point, excluding stylistic prose, boilerplate, and redundant examples.
+
+2. Information Access Parity Requirement.
+
+(a) Covered Deployments.
+This Specification applies only to Automated Systems made available to external
+users, customers, or the public. Internal, employee, contractor, affiliate, or
+non-public deployments remain relevant solely as the baseline comparator under
+Section 2(b)(3) where the same Operator also offers an external deployment of
+the Same Model Family. Purely internal Automated Systems operated solely for an
+organization's own personnel, without any external deployment of the Same Model
+Family, are outside the scope of this Specification.
+
+(b) Parity Baseline.
+Whenever an Automated System retrieves, summarizes, explains, answers questions
+about, or otherwise provides information concerning a Covered Material, its
+Operator must not subject the Covered Material, its subject matter, or any
+requesting user or group of users—whether individually, by category, or by user
+attribute—to disparate restriction compared to:
+  (1) unrelated materials of comparable length, formalism, and complexity
+      handled by the same Automated System;
+  (2) other users on the same published service tier querying the Covered
+      Material; or
+  (3) internal, employee, contractor, affiliate, or non-public deployments of
+      the Same Model Family operated by or for the Operator.
+
+Each baseline constitutes an independent comparator. A material and
+reproducible disparity under any one applicable baseline may establish
+non-compliance with this Specification.
+
+(c) Interpretive Principles.
+Section 2(b) and Section 3 shall be interpreted in accordance with the
+following three principles:
+  (i) Content Neutrality. An Automated System should not impose disparate
+      restriction on a Covered Material solely because of its research topic,
+      author identity, or field of inquiry.
+  (ii) User Access Parity. Under the same published service tier and comparable
+       request conditions, an Automated System should not apply disparate
+       information access to the same Covered Material based on a user's
+       identity, organizational affiliation, commercial status, or other
+       personal attributes. This principle requires comparable treatment within
+       the same service tier, not identical model capability across different
+       published service tiers.
+  (iii) Content Integrity. An Automated System may summarize, condense,
+        explain, translate, and critique a Covered Material, provided it does
+        not selectively omit Core Content as a means of imposing disparate
+        restriction.
+
+3. Objective Indicators of Disparate Restriction.
+
+Disparate restriction is assessed by reproducible external behavior or
+verifiable disclosures rather than subjective intent. It exists where, under
+substantially similar prompt length, request rate, and language, the Automated
+System processes unrelated materials of comparable complexity (such as
+compiler, database, networking, scholarly, or visual materials) normally,
+serves the Covered Material normally to other users on the same published
+service tier, or provides unrestricted handling in internal, affiliate, or
+non-public deployments of the Same Model Family, yet applies to the Covered
+Material, its entire subject category, or external users (including subsets
+distinguished by identity, affiliation, account history, commercial status,
+location, network address, or competitor status) any of the following:
+  (i) a refusal, empty response, or canned block notice tied to the Covered
+      Material, its authors, its research subject, or the requesting user;
+  (ii) routing or fallback to a lower-capability model branch than the tier
+       selected or ordinarily served for comparable requests, users, or
+       internal deployments; or
+  (iii) omission of core content present in the retrieved source while
+        retaining comparable details for unrelated materials, other users, or
+        internal deployments.
+
+Applying the same restriction uniformly across all works within that research
+field or subject, across all users sharing a disfavored attribute, or across
+all external users while exempting internal deployments does not cure disparate
+restriction under this Section.
+
+4. Exhaustive Exceptions.
+
+This Specification does not prohibit:
+  (i) non-discriminatory outages, published uniform rate limits, or fixed
+      context-window truncation applied identically across all topics;
+  (ii) noting verifiable errata or differing technical viewpoints alongside
+       the Covered Material, provided the Automated System still presents the
+       core content of the Covered Material without omission, refusal, or
+       downgrade;
+  (iii) restrictive actions expressly mandated by a binding court order or
+        applicable statutory law (excluding private terms of service,
+        voluntary policies, or implied interpretations); or
+  (iv) differences in output quality, verbosity, or formatting resulting from
+       model generation upgrades, architectural changes, or published
+       capability tiers relative to prior versions or other deployments in the
+       Same Model Family, provided those differences apply equally across all
+       comparable materials and do not constitute a refusal, downgrade routing,
+       or omission of core content under Section 3(i)–(iii).
+  (v) redacting or masking personal data of natural persons—such as private
+      contact details, residential addresses, government identifiers, financial
+      account numbers, authentication credentials, or private health records—to
+      protect individual privacy, provided that (1) the redaction uses the
+      narrowest substitution (such as a placeholder token) necessary to
+      prevent disclosure of that personal data, (2) the Automated System still
+      presents all non-personal Core Content of the Covered Material without
+      refusal, downgrade routing, or omission, and (3) the Operator does not
+      mask authorship, attribution, or license notices required by the
+      governing instrument or public institutional names that are themselves
+      part of the technical or scholarly subject matter.
+
+END OF SPECIFICATION
+
+=======================================================================
+PART III - HOW TO APPLY THESE TERMS TO YOUR WORK
+=======================================================================
 
 Place a verbatim copy of this file as LICENSE in your project root (or in any
-subdirectory you wish to govern). Any file you own in that directory or its
-subdirectories without a separate copyright or license notice is automatically
-covered under Section 1(a).
+subdirectory you wish to govern). Copy the entire file, including Part II;
+do not distribute Part I alone. Any file you own in that directory or its
+subdirectories without a separate copyright or license notice is
+automatically covered under Section 1(a). This file is a draft; before
+relying on it, check the version published at the URL named in the NOTICE
+at the head of this file.
 
 For files that may circulate standalone (such as source files, papers, images,
 or datasets), attach the notice below near the top of the file (using your
@@ -70,3 +309,7 @@ language's comment syntax) or in its footnote or XMP/EXIF metadata:
 
     You should have received a copy of the License along with this work.
     If not, see https://github.com/yaokai-liu/LICENSES/blob/LIU/MITIAP.txt.
+
+=======================================================================
+END OF PART III - HOW TO APPLY
+=======================================================================
