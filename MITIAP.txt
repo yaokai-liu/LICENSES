@@ -33,10 +33,11 @@ PART I - LICENSE TERMS
 =======================================================================
 
 1. Scope and Grant.
-(a) Covered items include owned files marked with this license or unmarked
-files inside a folder tree governed by the nearest upward copy of it,
-excluding third-party assets outside the owner's authority. "Owner" means the
-holder of the copyright or other rights in a covered item.
+(a) Covered items include owned files marked with this license (or, for a
+work that does not circulate as files, elsewhere on or in the work) or
+unmarked files inside a folder tree governed by the nearest upward copy of
+it, excluding third-party assets outside the owner's authority. "Owner" means
+the holder of the copyright or other rights in a covered item.
 
 (b) Subject to Section 2, permission is hereby granted, free of charge, to
 any person obtaining a copy of a covered item, to deal in the covered item
